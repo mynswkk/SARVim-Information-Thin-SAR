@@ -3,7 +3,7 @@
 
 ### Pretraining Linear-Time Foundation Models on Information-Thin SAR Images
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.xxxxx-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.40319)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.40319-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.40319)
 [![Models: Coming Soon](https://img.shields.io/badge/Models-Coming%20Soon-blue)](#-release-plan)
 
 <br>
