@@ -46,5 +46,5 @@ If you find SARVim useful in your research, please cite our paper.
 ```
 ## 🙏 Acknowledgements
 
-Our codebase builds on [Mamba](https://github.com/state-spaces/mamba), [MAE](https://github.com/facebookresearch/mae), [MMDetection](https://github.com/open-mmlab/mmdetection), [MMSegmentation](https://github.com/open-mmlab/mmsegmentation), and [MMEngine](https://github.com/open-mmlab/mmengine). MillionSAR pools 29 public SAR datasets; we thank the authors of all of them, as well as the authors of the open-source baselines we compare against.
+Our codebase builds on [Mamba](https://github.com/state-spaces/mamba), [MAE](https://github.com/facebookresearch/mae), [MMDetection](https://github.com/open-mmlab/mmdetection), [MMSegmentation](https://github.com/open-mmlab/mmsegmentation), and [MMEngine](https://github.com/open-mmlab/mmengine). We thank the authors of [SARATR-X](https://github.com/waterdisappear/SARATR-X) and [SARMAE](https://github.com/MiliLab/SARMAE) for their open-source code and models, the authors of the other baselines we compare against, and the authors of the 29 public SAR datasets that make up MillionSAR.
 
