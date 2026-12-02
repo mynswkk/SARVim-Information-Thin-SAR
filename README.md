@@ -1,4 +1,4 @@
-# SARVim
+
 <div align="center">
 
 ### Pretraining Linear-Time Foundation Models on Information-Thin SAR Images
